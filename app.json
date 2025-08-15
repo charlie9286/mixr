@@ -1,0 +1,18 @@
+{
+    "expo": {
+      "name": "system3colourmix",
+      "slug": "system3colourmix",
+      "version": "1.0.0",
+      "sdkVersion": "51.0.0",
+      "ios": {
+        "bundleIdentifier": "com.yourcompany.system3colourmix"
+      },
+      "android": {
+        "package": "com.yourcompany.system3colourmix"
+      },
+      "assetBundlePatterns": [
+        "**/*"
+      ]
+    }
+  }
+  
